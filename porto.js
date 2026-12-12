@@ -3,7 +3,7 @@
 // 1. PENGATURAN DASAR
 // =========================================
 
-const ASSET_PATH = "assets/";
+const ASSET_PATH = "";
 
 const $ = (selector, parent = document) =>
   parent.querySelector(selector);
